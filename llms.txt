@@ -1,10 +1,10 @@
 # Dulce de leche
 
-> Botiga a Rambla del Castell, 71, Vilanova i la Geltrú. Dulce de leche, amb atenció directa i telèfon de contacte.
+> Botiga a Rambla del Castell, 71, , Vilanova i la Geltrú. Dulce de leche, amb atenció directa i telèfon de contacte.
 
 Botiga · Vilanova i la Geltrú.
 
-Dulce de leche és botiga a Rambla del Castell, 71, a Vilanova i la Geltrú.
+Dulce de leche és botiga a Rambla del Castell, 71, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://dulcedeleche.vilanovailageltru.info/) — default
-- [Español](https://dulcedeleche.vilanovailageltru.info/es/)
-- [English](https://dulcedeleche.vilanovailageltru.info/en/)
+- [Català](https://dulce-de-leche.vilanovailageltru.info/) — default
+- [Español](https://dulce-de-leche.vilanovailageltru.info/es/)
+- [English](https://dulce-de-leche.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://dulcedeleche.vilanovailageltru.info
-- Sitemap: https://dulcedeleche.vilanovailageltru.info/sitemap.xml
+- Home: https://dulce-de-leche.vilanovailageltru.info
+- Sitemap: https://dulce-de-leche.vilanovailageltru.info/sitemap.xml
