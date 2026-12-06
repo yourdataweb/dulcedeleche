@@ -39,7 +39,7 @@
     {
       "author": "Killian Driscoll",
       "text": "Great little Argentinian cafe for bread, pastries, cakes, empanadas.",
-      "rating": 5.0,
+      "rating": 5,
       "language": "en",
       "relative": "3 years ago"
     }
@@ -60,5 +60,6 @@
   "offerEnds": "2026-12-19",
   "buyUrl": "",
   "offerEmail": "",
-  "codeNameReadable": "dulce-de-leche"
+  "codeNameReadable": "dulce-de-leche",
+  "clientReference": "dulce-de-leche_vilanovailageltru_info"
 }

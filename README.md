@@ -1,6 +1,6 @@
 # Dulce de leche — website
 
-Static site for **Dulce de leche**, a local shop at Rambla del Castell, 71, Vilanova i la Geltrú.
+Static site for **Dulce de leche**, a food business at Rambla del Castell, 71, Vilanova i la Geltrú.
 
 Three languages, server-rendered HTML per locale, plain CSS and one small
 progressive-enhancement script. No framework, no runtime dependencies.

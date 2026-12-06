@@ -1,6 +1,6 @@
 /* ==========================================================================
    Esports Prieto — styles
-   Palette: shop-steps green, shop-steps mint, brass detailing
+   Palette: food-steps green, food-steps mint, brass detailing
    ========================================================================== */
 
 @font-face {
@@ -469,47 +469,47 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 
 /* ---------- the shop ---------- */
-.shop__aboutGrid {
+.food__aboutGrid {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
   gap: clamp(1.75rem, 5vw, 3.5rem);
   align-items: start;
 }
-.shop__aboutCopy p { color: var(--ink-soft); }
+.food__aboutCopy p { color: var(--ink-soft); }
 /* The illustration and the facts are one card: a picture of this trade over the
    four facts a visitor came to read. */
-.shop__aboutCard {
+.food__aboutCard {
   background: #fff;
   border-radius: var(--radius-lg);
   overflow: hidden;
   border: 1px solid var(--paper-200);
   box-shadow: var(--shadow);
 }
-.shop__aboutMedia {
+.food__aboutMedia {
   margin: 0;
   aspect-ratio: 4 / 3;
   background: var(--paper-100);
   border-bottom: 1px solid var(--paper-200);
 }
-.shop__aboutMedia img {
+.food__aboutMedia img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
-.shop__aboutFacts {
+.food__aboutFacts {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem 1.25rem;
   margin: 0;
   padding: 1.4rem 1.35rem 1.5rem;
 }
-.shop-fact {
+.food-fact {
   display: flex;
   flex-direction: column-reverse;
   gap: .22rem;
   min-width: 0;
 }
-.shop-fact__value {
+.food-fact__value {
   margin: 0;
   font-family: var(--font-display);
   font-size: 1.02rem;
@@ -518,7 +518,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   line-height: 1.25;
   letter-spacing: -.01em;
 }
-.shop-fact__label {
+.food-fact__label {
   font-size: .7rem;
   letter-spacing: .12em;
   text-transform: uppercase;
@@ -528,7 +528,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 
 /* ---------- what we sell ---------- */
-.shop-grid {
+.food-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
   gap: 0;
@@ -538,14 +538,14 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   border-radius: var(--radius-sm);
   overflow: hidden;
 }
-.shop-card {
+.food-card {
   background: var(--paper-50);
   border-right: 1px solid var(--soft-300);
   border-bottom: 1px solid var(--soft-300);
   padding: 1.5rem 1.4rem 1.6rem;
   transition: background-color .2s ease;
 }
-.shop-card:hover { background: #fff; }
+.food-card:hover { background: #fff; }
 .card__icon {
   width: 2.5rem;
   height: 2.5rem;
@@ -557,33 +557,33 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   margin-bottom: .9rem;
 }
 .card__icon svg { width: 1.3rem; height: 1.3rem; }
-.shop-card h3 {
+.food-card h3 {
   font-family: var(--font-display);
   font-size: 1.12rem;
   margin-bottom: .4rem;
   color: var(--deep-900);
 }
-.shop-card p {
+.food-card p {
   font-size: .92rem;
   color: var(--ink-soft);
   line-height: 1.58;
 }
 
-/* ---------- shop-steps jobs ---------- */
-.shop__stepsHead { max-width: 46rem; }
-.shop-steps {
+/* ---------- food-steps jobs ---------- */
+.food__stepsHead { max-width: 46rem; }
+.food-steps {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 14.5rem), 1fr));
   gap: 1.5rem 1.75rem;
   margin-top: 2.75rem;
   position: relative;
 }
-.shop-step {
+.food-step {
   padding-top: 1.4rem;
   border-top: 2px solid var(--paper-200);
   position: relative;
 }
-.shop-step::before {
+.food-step::before {
   content: "";
   position: absolute;
   top: -2px;
@@ -592,17 +592,17 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   height: 2px;
   background: var(--accent-500);
 }
-.shop-step__title {
+.food-step__title {
   font-size: 1.14rem;
   margin-bottom: .45rem;
   color: var(--deep-900);
 }
-.shop-step__text {
+.food-step__text {
   font-size: .93rem;
   color: var(--ink-soft);
   line-height: 1.6;
 }
-.shop__stepsNote {
+.food__stepsNote {
   display: flex;
   align-items: flex-start;
   gap: .6rem;
@@ -615,20 +615,20 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   color: var(--ink-soft);
   max-width: 60ch;
 }
-.shop__stepsNote svg { flex: none; margin-top: .15rem; color: var(--accent-700); }
+.food__stepsNote svg { flex: none; margin-top: .15rem; color: var(--accent-700); }
 
 /* ---------- brands ---------- */
-.shop__chipsGrid {
+.food__chipsGrid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: clamp(1.75rem, 5vw, 3.5rem);
   align-items: center;
 }
-.shop__chipsText {
+.food__chipsText {
   color: rgba(246, 241, 234, .88);
   font-size: 1.02rem;
 }
-.shop__chipsNote {
+.food__chipsNote {
   display: flex;
   align-items: flex-start;
   gap: .55rem;
@@ -637,14 +637,14 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   color: var(--accent-300);
   max-width: 46ch;
 }
-.shop__chipsNote svg { flex: none; margin-top: .18rem; }
+.food__chipsNote svg { flex: none; margin-top: .18rem; }
 
-.shop-chips {
+.food-chips {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: .7rem;
 }
-.shop-chip {
+.food-chip {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1051,13 +1051,13 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
    Responsive
    ========================================================================== */
 @media (max-width: 1024px) {
-  .shop-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .food-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero__photo img { height: clamp(14rem, 38vh, 24rem); }
-  .shop__aboutGrid,
-  .shop__chipsGrid,
+  .food__aboutGrid,
+  .food__chipsGrid,
   .contact__grid { grid-template-columns: 1fr; }
-  .shop__aboutCard { max-width: 34rem; }
-  .shop-chips { max-width: 30rem; }
+  .food__aboutCard { max-width: 34rem; }
+  .food-chips { max-width: 30rem; }
   .footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
@@ -1103,7 +1103,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .hero__actions { flex-direction: column; align-items: stretch; }
   .hero__actions .btn { width: 100%; }
   .hero__facts { margin-top: 1.5rem; padding-top: 1.25rem; }
-  .shop__aboutFacts { gap: .9rem 1rem; padding: 1.15rem 1.1rem 1.25rem; }
+  .food__aboutFacts { gap: .9rem 1rem; padding: 1.15rem 1.1rem 1.25rem; }
   .reviews__head { flex-direction: column; align-items: flex-start; }
   .footer__grid { grid-template-columns: 1fr; gap: 1.75rem; }
   .map-shell { min-height: 17rem; aspect-ratio: 1 / 1; }
@@ -1111,7 +1111,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .cookiebar__actions { width: 100%; }
   .cookiebar__actions .btn { flex: 1; }
   .contact__phone { width: 100%; }
-  .shop-chips { grid-template-columns: 1fr; }
+  .food-chips { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 380px) {

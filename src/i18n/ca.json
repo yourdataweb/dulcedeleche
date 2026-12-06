@@ -6,10 +6,10 @@
   "countryName": "Espanya",
   "brand_sub": "Botiga · Vilanova i la Geltrú",
   "nav": {
-    "s1": "La botiga",
-    "s2": "Què hi trobaràs",
-    "s3": "Com comprar",
-    "s4": "Darrere el taulell",
+    "s1": "La casa",
+    "s2": "Què hi ha",
+    "s3": "Com es demana",
+    "s4": "A la cuina",
     "s5": "Opinions",
     "contact": "Contacte",
     "skip": "Ves al contingut principal",
@@ -19,7 +19,7 @@
     "eyebrow": "Rambla del Castell, 71 · Vilanova i la Geltrú",
     "title": "Dulce de leche, botiga a Vilanova",
     "subtitle": "Dulce de leche és botiga a Rambla del Castell, 71, , a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
-    "ctaPrimary": "Trucar a la botiga",
+    "ctaPrimary": "Trucar",
     "ctaSecondary": "Com arribar-hi",
     "fact1": "Botiga a Vilanova i la Geltrú",
     "fact2": "Atenció directa",
@@ -29,7 +29,7 @@
     "photoCredit": "Foto"
   },
   "about": {
-    "eyebrow": "La botiga",
+    "eyebrow": "La casa",
     "title": "Botiga de barri, amb tracte directe",
     "lead": "Dulce de leche és botiga a Rambla del Castell, 71, , a Vilanova i la Geltrú.",
     "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
@@ -45,62 +45,62 @@
     "illustrationAlt": "Il·lustració d'un mostrador amb cafè, pastissos i un cartell de la carta"
   },
   "features": {
-    "eyebrow": "Què hi trobaràs",
+    "eyebrow": "Què hi ha",
     "title": "Què s'hi fa",
     "lead": "Aquests són els serveis habituals. Si el que necessites no hi és, pregunta-ho.",
     "items": {
       "p1": {
-        "title": "Atenció al client",
-        "text": "Tracte directe amb qui fa la feina, sense intermediaris."
+        "title": "Fet al moment",
+        "text": "Res no s'escalfa d'ahir si es pot fer ara."
       },
       "p2": {
-        "title": "Servei a Vilanova",
-        "text": "Treball a la ciutat i a la comarca del Garraf."
+        "title": "Gènere fresc",
+        "text": "El que es compra cada dia i s'acaba el mateix dia."
       },
       "p3": {
-        "title": "Pressupost clar",
-        "text": "Es diu què es farà i quant costarà abans de començar."
+        "title": "Al·lèrgies a la vista",
+        "text": "Els ingredients es diuen sencers, sense endevinar."
       },
       "p4": {
-        "title": "Feina acabada",
-        "text": "Es repassa el resultat amb el client abans de donar-ho per tancat."
+        "title": "Per emportar",
+        "text": "Preparat per viatjar sense abocar-se."
       },
       "p5": {
-        "title": "Disponibilitat",
-        "text": "Es pot trucar per consultar disponibilitat o resoldre un dubte."
+        "title": "Encàrrecs",
+        "text": "Per a una taula o una celebració, amb avís."
       },
       "p6": {
-        "title": "Seguiment",
-        "text": "Si cal tornar-hi, es fa sense complicacions."
+        "title": "Preu a la vista",
+        "text": "El que es paga és el que es diu, sense sorpreses al final."
       }
     }
   },
   "menu": {
-    "eyebrow": "Com comprar",
-    "title": "Com funciona",
-    "lead": "Trucar, explicar què cal i acordar quan es fa.",
-    "note": "Si és urgent, digues-ho en trucar: es pot prioritzar.",
+    "eyebrow": "Com es demana",
+    "title": "Del taulell al plat",
+    "lead": "Es tria, es demana i es prepara al moment.",
+    "note": "Si tens una al·lèrgia o una intolerància, digues-ho abans de demanar.",
     "items": {
       "s1": {
-        "title": "Truques",
-        "text": "S'explica què necessites i per a quan."
+        "title": "Tries",
+        "text": "Es mira què hi ha i es pregunta pels ingredients."
       },
       "s2": {
-        "title": "Es concreta",
-        "text": "Es diu què es farà, amb quin cost i quin dia."
+        "title": "Demanes",
+        "text": "Es diu què vols i per a quantes persones."
       },
       "s3": {
-        "title": "Es fa la feina",
-        "text": "Amb el temps acordat i sense sorpreses."
+        "title": "Es prepara",
+        "text": "Al moment, amb el temps que necessita cada cosa."
       },
       "s4": {
-        "title": "Es revisa",
-        "text": "Es comprova el resultat abans de donar-ho per acabat."
+        "title": "T'ho emportes",
+        "text": "O es menja aquí, segons com vagi."
       }
     }
   },
   "aside": {
-    "eyebrow": "Darrere el taulell",
+    "eyebrow": "A la cuina",
     "title": "El criteri és el servei",
     "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
     "note": "Si tens un dubte, truca abans de venir: es pot resoldre per telèfon en menys temps.",
@@ -112,7 +112,7 @@
   "reviews": {
     "eyebrow": "Opinions",
     "title": "El que diuen els clients",
-    "lead": "Opinions publicades a la fitxa de Google de la botiga, reproduïdes tal com les van escriure.",
+    "lead": "Opinions publicades a la fitxa de Google del negoci, reproduïdes tal com les van escriure.",
     "starsLabel": "{n} de 5 estrelles",
     "reviewsWord": "opinions",
     "onGoogle": "a Google",
@@ -140,16 +140,16 @@
   },
   "contact": {
     "eyebrow": "Contacte",
-    "title": "Passa per la botiga o truca",
+    "title": "Trucar o passar-hi",
     "lead": "El telèfon és la via més ràpida per resoldre un dubte o demanar hora.",
     "addressLabel": "Adreça",
-    "phoneNote": "Trucada directa a la botiga.",
+    "phoneNote": "Trucada directa a la casa.",
     "plusCodeLabel": "Plus code",
     "listingLabel": "Fitxa a Google",
     "mapNote": "El mapa es carrega quan acceptes les galetes. També pots obrir la ubicació directament a Google Maps.",
     "mapLoad": "Carregar el mapa",
-    "mapTitle": "Mapa amb la ubicació de la botiga",
-    "ctaCall": "Trucar a la botiga",
+    "mapTitle": "Mapa amb la ubicació de la casa",
+    "ctaCall": "Trucar",
     "ctaDirections": "Indicacions",
     "whatsappCta": "Escriure per WhatsApp"
   },

@@ -6,10 +6,10 @@
   "countryName": "España",
   "brand_sub": "Tienda · Vilanova i la Geltrú",
   "nav": {
-    "s1": "La tienda",
-    "s2": "Qué encontrarás",
-    "s3": "Cómo comprar",
-    "s4": "Detrás del mostrador",
+    "s1": "La casa",
+    "s2": "Qué hay",
+    "s3": "Cómo se pide",
+    "s4": "En la cocina",
     "s5": "Opiniones",
     "contact": "Contacto",
     "skip": "Ve al contenido principal",
@@ -19,7 +19,7 @@
     "eyebrow": "Rambla del Castell, 71 · Vilanova i la Geltrú",
     "title": "Dulce de leche, tienda en Vilanova",
     "subtitle": "Dulce de leche es tienda en Rambla del Castell, 71, , en Vilanova i la Geltrú. Atención directa, sin intermediarios.",
-    "ctaPrimary": "Llamar a la tienda",
+    "ctaPrimary": "Llamar",
     "ctaSecondary": "Cómo llegar",
     "fact1": "Tienda en Vilanova i la Geltrú",
     "fact2": "Atención directa",
@@ -29,7 +29,7 @@
     "photoCredit": "Foto"
   },
   "about": {
-    "eyebrow": "La tienda",
+    "eyebrow": "La casa",
     "title": "Tienda de barrio, con trato directo",
     "lead": "Dulce de leche es tienda en Rambla del Castell, 71, , en Vilanova i la Geltrú.",
     "body1": "Lo que se hace aquí se hace con quien lo necesita delante: se escucha qué hace falta, se dice qué se puede hacer y se trabaja con el tiempo que necesita cada caso.",
@@ -45,62 +45,62 @@
     "illustrationAlt": "Ilustración de una barra con café, pasteles y un cartel de la carta"
   },
   "features": {
-    "eyebrow": "Qué encontrarás",
+    "eyebrow": "Qué hay",
     "title": "Qué se hace",
     "lead": "Estos son los servicios habituales. Si lo que necesitas no está, pregúntalo.",
     "items": {
       "p1": {
-        "title": "Atención al cliente",
-        "text": "Trato directo con quien hace el trabajo, sin intermediarios."
+        "title": "Hecho al momento",
+        "text": "Nada se recalentará de ayer si se puede hacer ahora."
       },
       "p2": {
-        "title": "Servicio en Vilanova",
-        "text": "Trabajo en la ciudad y en la comarca del Garraf."
+        "title": "Género fresco",
+        "text": "Lo que se compra cada día y se acaba el mismo día."
       },
       "p3": {
-        "title": "Presupuesto claro",
-        "text": "Se dice qué se hará y cuánto costará antes de empezar."
+        "title": "Alergias a la vista",
+        "text": "Los ingredientes se dicen enteros, sin adivinar."
       },
       "p4": {
-        "title": "Trabajo acabado",
-        "text": "Se repasa el resultado con el cliente antes de darlo por cerrado."
+        "title": "Para llevar",
+        "text": "Preparado para viajar sin derramarse."
       },
       "p5": {
-        "title": "Disponibilidad",
-        "text": "Se puede llamar para consultar disponibilidad o resolver una duda."
+        "title": "Encargos",
+        "text": "Para una mesa o una celebración, con aviso."
       },
       "p6": {
-        "title": "Seguimiento",
-        "text": "Si hay que volver, se hace sin complicaciones."
+        "title": "Precio a la vista",
+        "text": "Lo que se paga es lo que se dice, sin sorpresas al final."
       }
     }
   },
   "menu": {
-    "eyebrow": "Cómo comprar",
-    "title": "Cómo funciona",
-    "lead": "Llamar, explicar qué hace falta y acordar cuándo se hace.",
-    "note": "Si es urgente, dilo al llamar: se puede priorizar.",
+    "eyebrow": "Cómo se pide",
+    "title": "Del mostrador al plato",
+    "lead": "Se elige, se pide y se prepara al momento.",
+    "note": "Si tienes una alergia o una intolerancia, dilo antes de pedir.",
     "items": {
       "s1": {
-        "title": "Llamas",
-        "text": "Se explica qué necesitas y para cuándo."
+        "title": "Eliges",
+        "text": "Se mira qué hay y se pregunta por los ingredientes."
       },
       "s2": {
-        "title": "Se concreta",
-        "text": "Se dice qué se hará, con qué coste y qué día."
+        "title": "Pides",
+        "text": "Se dice qué quieres y para cuántas personas."
       },
       "s3": {
-        "title": "Se hace el trabajo",
-        "text": "Con el tiempo acordado y sin sorpresas."
+        "title": "Se prepara",
+        "text": "Al momento, con el tiempo que necesita cada cosa."
       },
       "s4": {
-        "title": "Se revisa",
-        "text": "Se comprueba el resultado antes de darlo por terminado."
+        "title": "Te lo llevas",
+        "text": "O se come aquí, según cómo vaya."
       }
     }
   },
   "aside": {
-    "eyebrow": "Detrás del mostrador",
+    "eyebrow": "En la cocina",
     "title": "El criterio es el servicio",
     "text": "La diferencia entre un servicio y un buen servicio es el criterio: saber qué conviene a cada caso y decirlo claramente, sin vender más de lo necesario.",
     "note": "Si tienes una duda, llama antes de venir: se puede resolver por teléfono en menos tiempo.",
@@ -112,7 +112,7 @@
   "reviews": {
     "eyebrow": "Opiniones",
     "title": "Lo que dicen los clientes",
-    "lead": "Opiniones publicadas en la ficha de Google de la tienda, reproducidas tal como las escribieron.",
+    "lead": "Opiniones publicadas en la ficha de Google del negocio, reproducidas tal como las escribieron.",
     "starsLabel": "{n} de 5 estrellas",
     "reviewsWord": "opiniones",
     "onGoogle": "en Google",
@@ -140,16 +140,16 @@
   },
   "contact": {
     "eyebrow": "Contacto",
-    "title": "Pasa por la tienda o llama",
+    "title": "Llamar o pasarse",
     "lead": "El teléfono es la vía más rápida para resolver una duda o pedir cita.",
     "addressLabel": "Dirección",
-    "phoneNote": "Llamada directa a la tienda.",
+    "phoneNote": "Llamada directa a la casa.",
     "plusCodeLabel": "Plus code",
     "listingLabel": "Ficha en Google",
     "mapNote": "El mapa se carga cuando aceptas las cookies. También puedes abrir la ubicación directamente en Google Maps.",
     "mapLoad": "Cargar el mapa",
-    "mapTitle": "Mapa con la ubicación de la tienda",
-    "ctaCall": "Llamar a la tienda",
+    "mapTitle": "Mapa con la ubicación de la casa",
+    "ctaCall": "Llamar",
     "ctaDirections": "Indicaciones",
     "whatsappCta": "Escribir por WhatsApp"
   },

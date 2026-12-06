@@ -6,10 +6,10 @@
   "countryName": "Spain",
   "brand_sub": "Shop · Vilanova i la Geltrú",
   "nav": {
-    "s1": "The shop",
-    "s2": "What you'll find",
-    "s3": "How to buy",
-    "s4": "Behind the counter",
+    "s1": "The place",
+    "s2": "What there is",
+    "s3": "How to order",
+    "s4": "In the kitchen",
     "s5": "Reviews",
     "contact": "Contact",
     "skip": "Skip to main content",
@@ -19,7 +19,7 @@
     "eyebrow": "Rambla del Castell, 71 · Vilanova i la Geltrú",
     "title": "Dulce de leche, shop in Vilanova",
     "subtitle": "Dulce de leche is a shop at Rambla del Castell, 71, , in Vilanova i la Geltrú. Direct service, no middlemen.",
-    "ctaPrimary": "Call the shop",
+    "ctaPrimary": "Call",
     "ctaSecondary": "Get directions",
     "fact1": "Shop in Vilanova i la Geltrú",
     "fact2": "Direct service",
@@ -29,7 +29,7 @@
     "photoCredit": "Photo"
   },
   "about": {
-    "eyebrow": "The shop",
+    "eyebrow": "The place",
     "title": "A neighbourhood shop, with direct service",
     "lead": "Dulce de leche is a shop at Rambla del Castell, 71, , in Vilanova i la Geltrú.",
     "body1": "What is done here is done with the person who needs it in front of you: we listen to what is needed, say what can be done and work at the pace each case requires.",
@@ -45,62 +45,62 @@
     "illustrationAlt": "Illustration of a counter with coffee, pastries and a menu board"
   },
   "features": {
-    "eyebrow": "What you'll find",
+    "eyebrow": "What there is",
     "title": "What we do",
     "lead": "These are the usual services. If what you need is not here, just ask.",
     "items": {
       "p1": {
-        "title": "Customer service",
-        "text": "Dealing directly with the person doing the work, no middlemen."
+        "title": "Made to order",
+        "text": "Nothing reheated from yesterday if it can be made now."
       },
       "p2": {
-        "title": "Serving Vilanova",
-        "text": "Working in the town and across the Garraf region."
+        "title": "Fresh produce",
+        "text": "Bought each day and gone the same day."
       },
       "p3": {
-        "title": "A clear quote",
-        "text": "You are told what will be done and what it will cost before we start."
+        "title": "Allergies out in the open",
+        "text": "The ingredients are named in full, not guessed at."
       },
       "p4": {
-        "title": "Finished work",
-        "text": "The result is reviewed with the customer before it is called done."
+        "title": "To take away",
+        "text": "Packed to travel without spilling."
       },
       "p5": {
-        "title": "Availability",
-        "text": "You can call to check availability or settle a question."
+        "title": "Orders",
+        "text": "For a table or a celebration, with notice."
       },
       "p6": {
-        "title": "Follow-up",
-        "text": "If it needs another visit, that is arranged without fuss."
+        "title": "The price in sight",
+        "text": "What you pay is what is quoted, no surprises at the end."
       }
     }
   },
   "menu": {
-    "eyebrow": "How to buy",
-    "title": "How it works",
-    "lead": "Call, explain what is needed and agree when it happens.",
-    "note": "If it is urgent, say so when you call: it can be prioritised.",
+    "eyebrow": "How to order",
+    "title": "From the counter to the plate",
+    "lead": "You choose it, order it, and it is made to order.",
+    "note": "If you have an allergy or an intolerance, say so before ordering.",
     "items": {
       "s1": {
-        "title": "You call",
-        "text": "You explain what you need and by when."
+        "title": "You choose",
+        "text": "You look at what there is and ask about the ingredients."
       },
       "s2": {
-        "title": "It is agreed",
-        "text": "You are told what will be done, at what cost and on what day."
+        "title": "You order",
+        "text": "You say what you want and for how many."
       },
       "s3": {
-        "title": "The work is done",
-        "text": "In the agreed time and without surprises."
+        "title": "It is made",
+        "text": "To order, taking the time each thing needs."
       },
       "s4": {
-        "title": "It is checked",
-        "text": "The result is checked before it is called finished."
+        "title": "You take it",
+        "text": "Or eat in, whichever suits."
       }
     }
   },
   "aside": {
-    "eyebrow": "Behind the counter",
+    "eyebrow": "In the kitchen",
     "title": "Judgement is the service",
     "text": "The difference between service and good service is judgement: knowing what suits each case and saying it plainly, without selling more than is needed.",
     "note": "If you have a question, call before coming in: it can often be sorted out over the phone in less time.",
@@ -112,7 +112,7 @@
   "reviews": {
     "eyebrow": "Reviews",
     "title": "What customers say",
-    "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
+    "lead": "Reviews published on the business's Google listing, reproduced as they were written.",
     "starsLabel": "{n} out of 5 stars",
     "reviewsWord": "reviews",
     "onGoogle": "on Google",
@@ -140,16 +140,16 @@
   },
   "contact": {
     "eyebrow": "Contact",
-    "title": "Drop by the shop or call",
+    "title": "Call or drop by",
     "lead": "The phone is the fastest way to settle a question or book a time.",
     "addressLabel": "Address",
-    "phoneNote": "Direct line to the shop.",
+    "phoneNote": "Direct line to the place.",
     "plusCodeLabel": "Plus code",
     "listingLabel": "Google listing",
     "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
     "mapLoad": "Load the map",
-    "mapTitle": "Map showing the shop location",
-    "ctaCall": "Call the shop",
+    "mapTitle": "Map showing the location of the place",
+    "ctaCall": "Call",
     "ctaDirections": "Directions",
     "whatsappCta": "Message on WhatsApp"
   },
